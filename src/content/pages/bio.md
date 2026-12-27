@@ -9,7 +9,7 @@ featuredimage: /img/portrait.jpg
 ---
 ## About the Artist
 
-Güler Hirsch, born in Ankara and now based in Cologne, is a ceramic artist holding a doctorate in her field. Her work centers on anthropomorphic forms and the representation of the human figure, which she has showcased in numerous national and international exhibitions.
+Güler Hirsch, born in Ankara and now based in Traunstein, is a ceramic artist holding a doctorate in her field. Her work centers on anthropomorphic forms and the representation of the human figure, which she has showcased in numerous national and international exhibitions.
 
 Beyond her artistic practice, Güler Hirsch is active in academic research, contributing her expertise to diverse projects. She regularly participates in workshops and conferences to foster exchange within the ceramics and art communities. Her creations merge technical precision with artistic expression, earning her recognition both in Turkey and internationally.
 
